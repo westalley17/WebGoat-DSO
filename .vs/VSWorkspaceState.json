@@ -1,0 +1,16 @@
+{
+  "ExpandedNodes": [
+    "",
+    "\\src",
+    "\\src\\main",
+    "\\src\\main\\java",
+    "\\src\\main\\java\\org",
+    "\\src\\main\\java\\org\\owasp",
+    "\\src\\main\\java\\org\\owasp\\webgoat",
+    "\\src\\main\\java\\org\\owasp\\webgoat\\lessons",
+    "\\src\\main\\java\\org\\owasp\\webgoat\\lessons\\sqlinjection",
+    "\\src\\main\\java\\org\\owasp\\webgoat\\lessons\\sqlinjection\\introduction"
+  ],
+  "SelectedNode": "\\src\\main\\java\\org\\owasp\\webgoat\\lessons\\sqlinjection\\introduction\\SqlInjectionLesson2.java",
+  "PreviewInSolutionExplorer": false
+}
